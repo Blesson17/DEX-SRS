@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"primary":"#004ac6","surface-container":"#eaeef2","canvas-slate":"#F8FAFC","surface-container-high":"#e4e9ed","on-surface-variant":"#434655","error":"#ba1a1a","on-tertiary-container":"#ffeed3","surface":"#f6fafe","tertiary-fixed-dim":"#f9bd22","tertiary":"#6d5000","surface-container-highest":"#dfe3e7","text-muted":"#64748B","on-primary":"#ffffff","primary-fixed":"#dbe1ff","error-container":"#ffdad6","on-error-container":"#93000a","secondary-container":"#708cfd","secondary-fixed-dim":"#b8c4ff","background":"#f6fafe","surface-dim":"#d6dade","deal-closing":"#FBBF24","surface-container-low":"#f0f4f8","on-tertiary-fixed":"#261a00","secondary":"#3755c3","outline-variant":"#c3c6d7","surface-tint":"#0053db","primary-fixed-dim":"#b4c5ff","on-primary-fixed":"#00174b","surface-border":"#E2E8F0","on-secondary-container":"#00217a","on-secondary-fixed":"#001453","inverse-primary":"#b4c5ff","on-tertiary-fixed-variant":"#5c4300","on-primary-container":"#eeefff","on-primary-fixed-variant":"#003ea8","inverse-surface":"#2c3134","text-primary":"#0F172A","on-surface":"#171c1f","on-background":"#171c1f","inverse-on-surface":"#edf1f5","surface-container-lowest":"#ffffff","surface-variant":"#dfe3e7","on-error":"#ffffff","on-secondary":"#ffffff","outline":"#737686","surface-bright":"#f6fafe","tertiary-container":"#8b6700","secondary-fixed":"#dde1ff","primary-container":"#2563eb","tertiary-fixed":"#ffdf9f","on-tertiary":"#ffffff","on-secondary-fixed-variant":"#173bab"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"space-xs":"0.25rem","space-xl":"2.5rem","margin":"2rem","space-sm":"0.5rem","space-lg":"1.5rem","space-md":"1rem","gutter":"1.25rem"},fontFamily:{"headline-lg":["Manrope"],"body-sm":["DM Sans"],"label-md":["DM Sans"],"label-sm":["DM Sans"],"headline-lg-mobile":["Manrope"],"title-md":["Manrope"],"display-lg":["Manrope"],"body-lg":["DM Sans"],"body-md":["DM Sans"],"headline-md":["Manrope"]},fontSize:{"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"label-md":["13px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"600"}],"headline-lg-mobile":["26px",{"lineHeight":"34px","letterSpacing":"-0.015em","fontWeight":"700"}],"title-md":["18px",{"lineHeight":"26px","letterSpacing":"-0.01em","fontWeight":"600"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.03em","fontWeight":"800"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}]}}}};</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col"><div class="h-16 px-space-lg flex items-center justify-between"><div class="flex items-center"><img alt="Colakin Logo" class="h-8 object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCnzf_5SPwPjq4Fqb3A72NkN70MJ87cdKy7EaSNGhyure9r-3ZY2DAmWVkN58mGyslh_D8koAcgGu5ePJqMdPjoQfgTngCxXT7fo6h_KQ2mbDmpDB5nJve1hTx307jPiZXRiHgIhlnlpBEUv8rvpWrrEZvNAAFpcXJDwVztOkT-mDU6d1yqIz7xp0DOgwkhIp1gGK57I76rt5S-LXteVnxv97yhr5OvV2_oTmvMwOXhqw"/></div></div><div class="px-space-md pt-space-md"><span class="px-space-sm font-label-sm text-label-sm uppercase text-text-muted font-bold tracking-wider block mb-space-xs">Operations</span><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-label-md rounded-lg shadow-sm"><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span>Dashboard</a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="leads" href="#"><span class="material-symbols-outlined text-[20px]">filter_alt</span>Leads</a><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-2 transition-colors bg-primary-container text-on-primary-container font-label-md rounded-lg shadow-sm" data-path="opportunities-&amp;-quotes" href="#"><span class="material-symbols-outlined text-[20px]">trending_up</span>Opportunities &amp; Quotes</a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="orders-&amp;-invoices" href="#"><span class="material-symbols-outlined text-[20px]">receipt_long</span>Orders &amp; Invoices</a></nav></div><div class="px-space-md pt-space-lg"><span class="px-space-sm font-label-sm text-label-sm uppercase text-text-muted font-bold tracking-wider block mb-space-xs">Governance</span><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-label-md rounded-lg shadow-sm"><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="audit-trail" href="#"><span class="material-symbols-outlined text-[20px]">history_edu</span>Audit Trail</a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="analytics" href="#"><span class="material-symbols-outlined text-[20px]">insights</span>Analytics</a></nav></div></div><div class="p-space-md m-space-sm bg-surface-container rounded-xl flex items-center justify-between"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-text-muted">Pipeline Stage</span><span class="font-label-md text-label-md text-on-surface font-semibold">Closing Sprint Q3</span></div><div class="w-2.5 h-2.5 rounded-full bg-deal-closing animate-pulse"></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl z-40 flex items-center justify-between px-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center gap-space-md flex-1 max-w-lg"><div class="relative w-full flex items-center"><span class="material-symbols-outlined absolute left-3 text-text-muted text-[18px]">search</span><input class="w-full pl-9 pr-4 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface placeholder:text-text-muted text-body-sm font-body-sm focus:outline-none focus:ring-1 focus:ring-primary shadow-sm" placeholder="Search leads, accounts, invoices, ARR..." type="text"/></div></div><div class="flex items-center gap-space-md"><button class="w-9 h-9 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors relative" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-error"></span></button><button class="w-9 h-9 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">help</span></button><div class="h-6 w-px bg-surface-container-highest"></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface leading-tight">Alex Morgan</span><span class="font-label-sm text-label-sm text-text-muted leading-tight">Manager</span></div></div></div></header><main class="w-full pt-16 bg-background px-space-lg pb-space-xl"><div class="flex flex-col w-full pb-space-xl">
+<!-- Top Hero Header / Breadcrumb & High-Density Stats Bar -->
+<div class="flex flex-col gap-space-md mb-space-lg">
+<!-- Breadcrumb & Primary Action Group -->
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs text-text-muted font-label-sm text-label-sm uppercase tracking-wider mb-1">
+<a class="hover:text-primary transition-colors" href="#">Opportunities</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="font-medium text-on-surface">OPP-2026-0042</span>
+</div>
+<div class="flex items-baseline gap-space-md">
+<h1 class="font-headline-lg text-headline-lg text-text-primary tracking-tight">Enterprise Treasury Suite</h1>
+<span class="px-2.5 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-semibold tracking-wide">
+            ENTERPRISE TIER
+          </span>
+</div>
+</div>
+<!-- Action Cluster -->
+<div class="flex items-center gap-space-sm">
+<button class="flex items-center gap-1.5 px-space-md py-2 rounded-lg bg-surface-container-lowest text-text-primary font-label-md text-label-md shadow-sm hover:bg-surface-container transition-all active:scale-95" id="btn-preview-pdf" type="button">
+<span class="material-symbols-outlined text-[18px] text-text-muted">picture_as_pdf</span>
+          Preview Branded PDF
+        </button>
+<button class="flex items-center gap-1.5 px-space-md py-2 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md shadow-md hover:bg-primary transition-all active:scale-95" id="btn-create-order" type="button">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+          Create Sales Order
+        </button>
+<button class="w-9 h-9 flex items-center justify-center rounded-lg bg-surface-container-lowest text-text-muted hover:text-text-primary hover:bg-surface-container transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Deal Key Metrics Bar -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-md p-space-md rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex flex-col pl-space-xs">
+<span class="font-label-sm text-label-sm text-text-muted uppercase tracking-wider">Deal Value</span>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-display-lg text-display-lg font-bold text-text-primary">$84,000</span>
+<span class="font-label-sm text-label-sm text-text-muted font-medium">.00 USD</span>
+</div>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-text-muted uppercase tracking-wider">Stage &amp; Win Rate</span>
+<div class="flex items-center gap-2 mt-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-deal-closing/20 text-on-surface font-label-md text-label-md font-bold">
+            Negotiation (70%)
+          </span>
+<span class="w-2 h-2 rounded-full bg-deal-closing animate-ping"></span>
+</div>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-text-muted uppercase tracking-wider">Forecast Category</span>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">target</span>
+<span class="font-title-md text-title-md font-semibold text-text-primary">Commit</span>
+</div>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-text-muted uppercase tracking-wider">Deal Owner</span>
+<div class="flex items-center gap-2 mt-1.5">
+<div class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-sm text-[11px] font-bold">
+            AM
+          </div>
+<span class="font-label-md text-label-md text-text-primary font-medium">Alex Morgan</span>
+<span class="font-label-sm text-label-sm text-text-muted">· Sr. Dir</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Pipeline Stage Stepper Bar -->
+<div class="w-full bg-surface-container-lowest p-space-md rounded-xl shadow-sm mb-space-lg">
+<div class="flex items-center justify-between relative">
+<!-- Background Connecting Line -->
+<div class="absolute left-8 right-8 top-1/2 -translate-y-1/2 h-1 bg-surface-container rounded-full z-0"></div>
+<div class="absolute left-8 top-1/2 -translate-y-1/2 h-1 bg-primary-container transition-all duration-500 rounded-full z-0" style="width: 66%;"></div>
+<!-- Stage 1: Discovery -->
+<div class="relative z-10 flex flex-col items-center gap-1.5 cursor-pointer group">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="font-label-md text-label-md text-text-primary font-semibold">Discovery</span>
+<span class="font-label-sm text-label-sm text-text-muted">20% · Passed Nov 15</span>
+</div>
+</div>
+<!-- Stage 2: Proposal -->
+<div class="relative z-10 flex flex-col items-center gap-1.5 cursor-pointer group">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="font-label-md text-label-md text-text-primary font-semibold">Proposal</span>
+<span class="font-label-sm text-label-sm text-text-muted">40% · Passed Nov 18</span>
+</div>
+</div>
+<!-- Stage 3: Negotiation (Active) -->
+<div class="relative z-10 flex flex-col items-center gap-1.5 cursor-pointer group">
+<div class="w-9 h-9 rounded-full bg-deal-closing text-text-primary flex items-center justify-center shadow-md scale-110">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">handshake</span>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="font-label-md text-label-md text-primary font-bold">Negotiation</span>
+<span class="font-label-sm text-label-sm text-text-primary font-semibold bg-deal-closing/20 px-1.5 py-0.5 rounded">Current Active Stage</span>
+</div>
+</div>
+<!-- Stage 4: Won (Locked) -->
+<div class="relative z-10 flex flex-col items-center gap-1.5 opacity-60">
+<div class="w-8 h-8 rounded-full bg-surface-container text-text-muted flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="font-label-md text-label-md text-text-muted font-medium">Won</span>
+<span class="font-label-sm text-label-sm text-text-muted">100% · Requires Order Acceptance</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Content Layout (Desktop 65% / 35% Split Workspace) -->
+<div class="grid grid-cols-12 gap-space-lg items-start">
+<!-- Left / Main Column (65% / 8 columns) -->
+<div class="col-span-12 xl:col-span-8 flex flex-col gap-space-lg">
+<!-- Branded Quote Container Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<!-- Quote Header Banner -->
+<div class="p-space-lg bg-surface-container-low flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[24px]">description</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-sm">
+<span class="font-title-md text-title-md font-bold text-text-primary">Quote Q-2026-0018</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">lock</span> Sent (Locked)
+                </span>
+</div>
+<span class="font-body-sm text-body-sm text-text-muted">Commercial Version 2.1 · Generated on Nov 20, 2026</span>
+</div>
+</div>
+<div class="flex items-center gap-space-lg text-right">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-text-muted uppercase">Valid Until</span>
+<span class="font-label-md text-label-md text-text-primary font-bold">15 Dec 2026</span>
+</div>
+<div class="h-8 w-px bg-surface-container-high"></div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-text-muted uppercase">Primary Signer</span>
+<span class="font-label-md text-label-md text-text-primary font-semibold">Elena Rostova</span>
+<span class="font-body-sm text-body-sm text-text-muted">VP Treasury</span>
+</div>
+</div>
+</div>
+<!-- Line Items Table Section -->
+<div class="p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md font-bold text-text-primary">Commercial Line Items</span>
+<span class="font-label-sm text-label-sm text-text-muted">Currency: USD ($) · Excludes custom telemetry extensions</span>
+</div>
+<div class="overflow-x-auto rounded-lg bg-canvas-slate">
+<table class="w-full text-left font-body-md text-body-md border-collapse">
+<thead>
+<tr class="bg-surface-container text-text-muted font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-3 px-4">Item SKU</th>
+<th class="py-3 px-4">Description</th>
+<th class="py-3 px-4">Unit</th>
+<th class="py-3 px-4 text-center">Qty</th>
+<th class="py-3 px-4 text-right">Unit Price</th>
+<th class="py-3 px-4 text-right">Discount</th>
+<th class="py-3 px-4 text-right">Total</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-text-primary">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="py-4 px-4 font-mono font-medium text-body-sm text-primary">SKU-TR-01</td>
+<td class="py-4 px-4">
+<div class="flex flex-col">
+<span class="font-semibold text-text-primary">Core Treasury License</span>
+<span class="font-body-sm text-body-sm text-text-muted">Real-time liquidity forecasting, FX risk routing engine &amp; multi-bank clearing</span>
+</div>
+</td>
+<td class="py-4 px-4 font-label-sm text-label-sm text-text-muted">user/mo</td>
+<td class="py-4 px-4 text-center font-mono font-semibold">10</td>
+<td class="py-4 px-4 text-right font-mono">$6,500.00</td>
+<td class="py-4 px-4 text-right">
+<span class="inline-flex px-1.5 py-0.5 rounded bg-surface-container-high font-mono text-body-sm text-text-primary font-semibold">
+                      10% ($650)
+                    </span>
+</td>
+<td class="py-4 px-4 text-right font-mono font-bold text-text-primary">$58,500.00</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-lowest transition-colors bg-surface-container-lowest/50">
+<td class="py-4 px-4 font-mono font-medium text-body-sm text-primary">SKU-IMP-02</td>
+<td class="py-4 px-4">
+<div class="flex flex-col">
+<span class="font-semibold text-text-primary">Implementation &amp; Onboarding Pack</span>
+<span class="font-body-sm text-body-sm text-text-muted">Dedicated solution architect, ERP bridge setup &amp; automated stress-testing sandbox</span>
+</div>
+</td>
+<td class="py-4 px-4 font-label-sm text-label-sm text-text-muted">package</td>
+<td class="py-4 px-4 text-center font-mono font-semibold">1</td>
+<td class="py-4 px-4 text-right font-mono">$25,500.00</td>
+<td class="py-4 px-4 text-right text-text-muted font-mono">0%</td>
+<td class="py-4 px-4 text-right font-mono font-bold text-text-primary">$25,500.00</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Bottom Financial Calculation Breakdown -->
+<div class="flex flex-col md:flex-row justify-between items-start pt-space-md gap-space-lg">
+<div class="flex flex-col max-w-sm gap-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-muted font-bold">Authorized Signatory</span>
+<div class="p-space-sm bg-surface-container-low rounded-lg flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">verified_user</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-text-primary font-bold">Elena Rostova</span>
+<span class="font-body-sm text-body-sm text-text-muted">e.rostova@globatreasury.corp</span>
+</div>
+<span class="ml-auto font-label-sm text-label-sm px-2 py-0.5 rounded bg-primary/10 text-primary font-bold">Verified VP</span>
+</div>
+</div>
+<!-- Financial Breakdown Table / Card -->
+<div class="w-full md:w-80 p-space-md rounded-xl bg-surface-container-low flex flex-col gap-2">
+<div class="flex justify-between items-center text-text-muted font-body-sm text-body-sm">
+<span>Subtotal (Gross)</span>
+<span class="font-mono text-text-primary font-medium">$84,000.00</span>
+</div>
+<div class="flex justify-between items-center text-text-muted font-body-sm text-body-sm">
+<span class="flex items-center gap-1">
+                  Tax <span class="text-[10px] px-1 py-0.2 rounded bg-surface-container font-mono">0.00% EXEMPT</span>
+</span>
+<span class="font-mono text-text-primary font-medium">$0.00</span>
+</div>
+<div class="flex justify-between items-center text-text-muted font-body-sm text-body-sm">
+<span>Estimated Annual Hosting</span>
+<span class="font-mono text-text-primary font-medium">Included</span>
+</div>
+<div class="h-px bg-surface-container-high my-1"></div>
+<div class="flex justify-between items-baseline pt-1">
+<span class="font-title-md text-title-md font-bold text-text-primary">Grand Total</span>
+<div class="flex flex-col items-end">
+<span class="font-display-lg text-[28px] font-bold text-primary font-mono leading-none">$84,000.00</span>
+<span class="font-label-sm text-label-sm text-text-muted">USD / Year 1</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Notes & Commercial Terms Section -->
+<div class="p-space-lg bg-canvas-slate flex flex-col gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-text-muted text-[18px]">gavel</span>
+<span class="font-label-md text-label-md text-text-primary font-bold">Notes &amp; Commercial Terms</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md pt-1">
+<div class="flex flex-col p-space-sm rounded-lg bg-surface-container-lowest">
+<span class="font-label-sm text-label-sm text-text-muted uppercase">Payment Timing</span>
+<span class="font-label-md text-label-md text-text-primary font-semibold mt-0.5">Net 30 Cash Days</span>
+<span class="font-body-sm text-body-sm text-text-muted">From validated digital signature invoice.</span>
+</div>
+<div class="flex flex-col p-space-sm rounded-lg bg-surface-container-lowest">
+<span class="font-label-sm text-label-sm text-text-muted uppercase">SLA Benchmark</span>
+<span class="font-label-md text-label-md text-text-primary font-semibold mt-0.5">99.98% Uptime SLA</span>
+<span class="font-body-sm text-body-sm text-text-muted">Enterprise 24/7 dedicated support desk.</span>
+</div>
+<div class="flex flex-col p-space-sm rounded-lg bg-surface-container-lowest">
+<span class="font-label-sm text-label-sm text-text-muted uppercase">Jurisdiction</span>
+<span class="font-label-md text-label-md text-text-primary font-semibold mt-0.5">State of Delaware</span>
+<span class="font-body-sm text-body-sm text-text-muted">Mutual indemnity caps locked at 1.5x ARR.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Live Contract Preview Window Mini -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-lg bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[24px]">terminal</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md font-bold text-text-primary">Ready to Trigger ERP Sync?</span>
+<span class="font-body-sm text-body-sm text-text-muted">NetSuite &amp; Salesforce Revenue Cloud webhooks stand armed for automated posting upon quote acceptance.</span>
+</div>
+</div>
+<button class="px-space-md py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold transition-colors" type="button">
+          View Webhook Payload
+        </button>
+</div>
+</div>
+<!-- Right Column (35% / 4 columns) -->
+<div class="col-span-12 xl:col-span-4 flex flex-col gap-space-lg">
+<!-- Quick Action Deck -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<span class="font-label-sm text-label-sm text-text-muted uppercase tracking-wider font-bold">Quick Actions</span>
+<div class="flex flex-col gap-2">
+<button class="w-full flex items-center justify-between px-space-md py-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-text-primary font-label-md text-label-md transition-colors group" id="btn-revise-quote" type="button">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">edit_document</span>
+              Revise Quote (Create New Draft)
+            </span>
+<span class="material-symbols-outlined text-text-muted text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<button class="w-full flex items-center justify-between px-space-md py-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-text-primary font-label-md text-label-md transition-colors group" id="btn-send-link" type="button">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">send</span>
+              Send Acceptance Link
+            </span>
+<span class="material-symbols-outlined text-text-muted text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<button class="w-full flex items-center justify-between px-space-md py-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-text-primary font-label-md text-label-md transition-colors group" id="btn-download-exec" type="button">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">download</span>
+              Download Executive Summary
+            </span>
+<span class="material-symbols-outlined text-text-muted text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Deal Intelligence Card -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md font-bold text-text-primary">Deal Intelligence</span>
+<span class="material-symbols-outlined text-text-muted text-[20px]">insights</span>
+</div>
+<div class="flex flex-col gap-space-md">
+<!-- Intelligence Items -->
+<div class="flex justify-between items-center p-space-sm rounded-lg bg-surface-container-low">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-text-muted">Expected Close Date</span>
+<span class="font-label-md text-label-md text-text-primary font-bold">Dec 20, 2026</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-primary/10 text-primary font-label-sm text-label-sm font-semibold">18 Days Left</span>
+</div>
+<div class="flex justify-between items-center p-space-sm rounded-lg bg-surface-container-low">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-text-muted">Weighted ARR Value</span>
+<span class="font-display-lg text-[22px] font-bold text-text-primary font-mono">$58,800.00</span>
+</div>
+<span class="font-label-sm text-label-sm text-text-muted">70% Factor</span>
+</div>
+<div class="flex justify-between items-center p-space-sm rounded-lg bg-surface-container-low">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-text-muted">Primary Competitor</span>
+<span class="font-label-md text-label-md text-text-primary font-semibold">None (Sole Bidder)</span>
+</div>
+<span class="material-symbols-outlined text-deal-closing text-[18px]" style="font-variation-settings: 'FILL' 1;">shield</span>
+</div>
+</div>
+<!-- Deal Health Ring Mini DataViz -->
+<div class="p-space-md rounded-xl bg-canvas-slate flex items-center gap-space-md">
+<div class="relative w-16 h-16 flex items-center justify-center shrink-0">
+<svg class="w-16 h-16 -rotate-90" viewbox="0 0 36 36">
+<path class="text-surface-container" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3.5"></path>
+<path class="text-primary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="88, 100" stroke-linecap="round" stroke-width="3.5"></path>
+</svg>
+<span class="absolute font-headline-md text-headline-md font-bold text-text-primary">88</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-text-primary">High Velocity Score</span>
+<span class="font-body-sm text-body-sm text-text-muted">Legal counsel approved data governance amendments with zero redlines.</span>
+</div>
+</div>
+</div>
+<!-- Commercial Audit Chain Tracker -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md font-bold text-text-primary">Commercial Audit Chain</span>
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wide">SOC-2 Verified</span>
+</div>
+<div class="relative pl-6 flex flex-col gap-space-lg">
+<!-- Timeline Vertical Track -->
+<div class="absolute left-2.5 top-2 bottom-2 w-0.5 bg-surface-container"></div>
+<!-- Step 1 -->
+<div class="relative flex flex-col">
+<div class="absolute -left-6 top-1 w-3 h-3 rounded-full bg-primary ring-4 ring-surface-container-lowest"></div>
+<div class="flex items-baseline justify-between">
+<span class="font-label-md text-label-md font-semibold text-text-primary">Lead Qualified</span>
+<span class="font-label-sm text-label-sm text-text-muted">Nov 14, 09:30</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-muted">BANT evaluation scored 94/100 by SDR System</span>
+</div>
+<!-- Step 2 -->
+<div class="relative flex flex-col">
+<div class="absolute -left-6 top-1 w-3 h-3 rounded-full bg-primary ring-4 ring-surface-container-lowest"></div>
+<div class="flex items-baseline justify-between">
+<span class="font-label-md text-label-md font-semibold text-text-primary">Opportunity Opened</span>
+<span class="font-label-sm text-label-sm text-text-muted">Nov 14, 14:15</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-muted">OPP-2026-0042 minted by Alex Morgan</span>
+</div>
+<!-- Step 3 -->
+<div class="relative flex flex-col">
+<div class="absolute -left-6 top-1 w-3 h-3 rounded-full bg-primary-container ring-4 ring-surface-container-lowest"></div>
+<div class="flex items-baseline justify-between">
+<span class="font-label-md text-label-md font-bold text-primary">Quote Q-2026-0018 Sent</span>
+<span class="font-label-sm text-label-sm text-text-muted">Nov 20, 11:00</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-muted">Dispatched to Elena Rostova. Delivered &amp; opened 3 times.</span>
+</div>
+<!-- Step 4 Pending -->
+<div class="relative flex flex-col opacity-60">
+<div class="absolute -left-6 top-1 w-3 h-3 rounded-full bg-surface-container ring-4 ring-surface-container-lowest"></div>
+<div class="flex items-baseline justify-between">
+<span class="font-label-md text-label-md font-semibold text-text-muted">Sales Order Finalized</span>
+<span class="font-label-sm text-label-sm text-text-muted">Pending</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-muted">Awaiting electronic signature &amp; PO issuance</span>
+</div>
+</div>
+</div>
+<!-- Account Contact Micro-Profile Card -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Professional studio portrait of Elena Rostova, VP of Corporate Treasury, wearing a tailored navy blazer against a neutral architectural studio backdrop with soft clinical lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYSEYsREPpfm-0T2kY5hDjHCsK7SWg97wEwSZW_YFk6O7iUuYBspMqHTJmecQSvwYdG7A3Z63P_LT4S1Y0zRvYfb7ynDpGHwZzl8COLlOZnEyzbNJhNAVhSiiPWFwcpUOuOMB00B9ZR2idypfwysCSauXSxLLmJuQHpNPwERC-64EkQUa_ls-dzu3zv71g184RFQUkq5k4gQ6To2IlnKskJl8Naz8LO4_DfEbjShbj"/>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md font-bold text-text-primary">Elena Rostova</span>
+<span class="material-symbols-outlined text-primary text-[14px]">check_circle</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-muted">Global Treasury Corp · NY Office</span>
+<span class="font-label-sm text-label-sm text-primary hover:underline cursor-pointer">e.rostova@globatreasury.corp</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Action Notification Toast (Hidden by default, triggered via JS) -->
+<div class="fixed bottom-8 right-8 z-50 bg-inverse-surface text-inverse-on-surface px-space-md py-space-sm rounded-xl shadow-xl flex items-center gap-space-sm opacity-0 pointer-events-none translate-y-4 transition-all duration-300" id="action-toast">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-[20px]">info</span>
+<span class="font-body-md text-body-md" id="toast-message">Action completed successfully.</span>
+</div>
+</div>
+<script>
+  (function() {
+    const toast = document.getElementById('action-toast');
+    const toastMsg = document.getElementById('toast-message');
+
+    function showToast(message) {
+      if (!toast || !toastMsg) return;
+      toastMsg.textContent = message;
+      toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 3500);
+    }
+
+    const btnPdf = document.getElementById('btn-preview-pdf');
+    if (btnPdf) {
+      btnPdf.addEventListener('click', () => {
+        showToast('Compiling secure branded PDF for Quote Q-2026-0018...');
+      });
+    }
+
+    const btnOrder = document.getElementById('btn-create-order');
+    if (btnOrder) {
+      btnOrder.addEventListener('click', () => {
+        showToast('Initiating Sales Order SO-2026-0091 linked to Treasury Suite.');
+      });
+    }
+
+    const btnRevise = document.getElementById('btn-revise-quote');
+    if (btnRevise) {
+      btnRevise.addEventListener('click', () => {
+        showToast('Cloned Quote Q-2026-0018 into draft Q-2026-0019.');
+      });
+    }
+
+    const btnSend = document.getElementById('btn-send-link');
+    if (btnSend) {
+      btnSend.addEventListener('click', () => {
+        showToast('Direct acceptance magic link dispatched to Elena Rostova.');
+      });
+    }
+
+    const btnDownload = document.getElementById('btn-download-exec');
+    if (btnDownload) {
+      btnDownload.addEventListener('click', () => {
+        showToast('Downloading Executive Summary Deck (XLSX / PDF).');
+      });
+    }
+  })();
+</script></main></div></body></html>

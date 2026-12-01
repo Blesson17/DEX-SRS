@@ -1,0 +1,743 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container-lowest": "#ffffff", "on-secondary": "#ffffff", "tertiary": "#6d5000", "on-error": "#ffffff", "outline": "#737686", "primary-fixed": "#dbe1ff", "primary": "#004ac6", "secondary-fixed-dim": "#b8c4ff", "tertiary-fixed": "#ffdf9f", "on-tertiary-fixed-variant": "#5c4300", "secondary-container": "#708cfd", "surface-container": "#eaeef2", "surface-container-high": "#e4e9ed", "deal-closing": "#FBBF24", "on-surface": "#171c1f", "error-container": "#ffdad6", "surface": "#f6fafe", "outline-variant": "#c3c6d7", "surface-container-low": "#f0f4f8", "on-primary-fixed": "#00174b", "on-secondary-fixed-variant": "#173bab", "inverse-surface": "#2c3134", "surface-bright": "#f6fafe", "error": "#ba1a1a", "on-tertiary-fixed": "#261a00", "surface-variant": "#dfe3e7", "tertiary-fixed-dim": "#f9bd22", "tertiary-container": "#8b6700", "inverse-on-surface": "#edf1f5", "on-primary": "#ffffff", "on-secondary-container": "#00217a", "text-muted": "#64748B", "surface-border": "#E2E8F0", "on-primary-container": "#eeefff", "secondary-fixed": "#dde1ff", "on-primary-fixed-variant": "#003ea8", "secondary": "#3755c3", "background": "#f6fafe", "surface-dim": "#d6dade", "canvas-slate": "#F8FAFC", "on-secondary-fixed": "#001453", "primary-fixed-dim": "#b4c5ff", "primary-container": "#2563eb", "on-tertiary": "#ffffff", "surface-tint": "#0053db", "surface-container-highest": "#dfe3e7", "inverse-primary": "#b4c5ff", "on-error-container": "#93000a", "on-background": "#171c1f", "on-tertiary-container": "#ffeed3", "on-surface-variant": "#434655", "text-primary": "#0F172A" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-sm": "0.5rem", "space-xs": "0.25rem", "space-xl": "2.5rem", "gutter": "1.25rem", "space-md": "1rem", "space-lg": "1.5rem", "margin": "2rem" }, "fontFamily": { "body-sm": [ "DM Sans" ], "label-sm": [ "DM Sans" ], "body-md": [ "DM Sans" ], "title-md": [ "Manrope" ], "label-md": [ "DM Sans" ], "headline-lg": [ "Manrope" ], "display-lg": [ "Manrope" ], "body-lg": [ "DM Sans" ], "headline-lg-mobile": [ "Manrope" ], "headline-md": [ "Manrope" ] }, "fontSize": { "body-sm": [ "12px", { "lineHeight": "18px", "fontWeight": "400" } ], "label-sm": [ "11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" } ], "body-md": [ "14px", { "lineHeight": "20px", "fontWeight": "400" } ], "title-md": [ "18px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "label-md": [ "13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" } ], "headline-lg": [ "32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "display-lg": [ "40px", { "lineHeight": "48px", "letterSpacing": "-0.03em", "fontWeight": "800" } ], "body-lg": [ "16px", { "lineHeight": "24px", "fontWeight": "400" } ], "headline-lg-mobile": [ "26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" } ], "headline-md": [ "24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" } ] } } } };</script></head><body class="bg-canvas-slate text-on-surface font-body-md text-body-md antialiased"><aside class="fixed left-0 top-0 h-screen w-72 bg-surface-container-lowest flex flex-col z-50 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-space-lg flex items-center gap-space-sm bg-surface-container-lowest"><a href="#" class="flex items-center gap-2"><img src="https://lh3.googleusercontent.com/aida/ALJJyrCnzf_5SPwPjq4Fqb3A72NkN70MJ87cdKy7EaSNGhyure9r-3ZY2DAmWVkN58mGyslh_D8koAcgGu5ePJqMdPjoQfgTngCxXT7fo6h_KQ2mbDmpDB5nJve1hTx307jPiZXRiHgIhlnlpBEUv8rvpWrrEZvNAAFpcXJDwVztOkT-mDU6d1yqIz7xp0DOgwkhIp1gGK57I76rt5S-LXteVnxv97yhr5OvV2_oTmvMwOXhqw" alt="Colakin" class="h-8 w-auto object-contain"><div class="flex flex-col pl-2 border-l border-surface-border"><span class="font-title-md text-title-md tracking-tight text-text-primary leading-none">Sales</span><span class="font-label-sm text-label-sm uppercase tracking-wider text-text-muted mt-1">Revenue Intel</span></div></a></div><div class="flex-1 overflow-y-auto px-space-md py-space-md flex flex-col gap-space-lg"><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary font-title-md"><div class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-text-muted">Operations</div><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span class="font-label-md text-label-md">Dashboard</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="leads" href="#"><span class="material-symbols-outlined text-[20px]">filter_alt</span><span class="font-label-md text-label-md">Leads</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="opportunities-quotes" href="#"><span class="material-symbols-outlined text-[20px]">trending_up</span><span class="font-label-md text-label-md">Opportunities &amp; Quotes</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="orders-invoices" href="#"><span class="material-symbols-outlined text-[20px]">description</span><span class="font-label-md text-label-md">Orders &amp; Invoices</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg transition-all bg-primary-container text-on-primary font-title-md" data-path="directory" href="#"><span class="material-symbols-outlined text-[20px]">corporate_fare</span><span class="font-label-md text-label-md">Directory</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="reports-analytics" href="#"><span class="material-symbols-outlined text-[20px]">insert_chart</span><span class="font-label-md text-label-md">Reports &amp; Analytics</span></a></nav><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary font-title-md"><div class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-text-muted">Governance</div><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="audit-trail" href="#"><span class="material-symbols-outlined text-[20px]">verified_user</span><span class="font-label-md text-label-md">Audit Trail</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="analytics-governance" href="#"><span class="material-symbols-outlined text-[20px]">vital_signs</span><span class="font-label-md text-label-md">Analytics</span></a></nav></div><div class="p-space-md"><div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-xs"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm uppercase tracking-wider text-text-muted">Pipeline Stage</span><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-deal-closing opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-deal-closing"></span></span></div><div class="flex items-center gap-space-xs"><span class="font-title-md text-title-md text-text-primary font-semibold">Closing Sprint Q3</span></div><div class="flex items-center justify-between text-text-muted font-body-sm text-body-sm mt-1"><span>Target: $4.2M ARR</span><span class="font-label-sm text-label-sm text-primary font-bold">86%</span></div></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl z-40 px-space-lg flex items-center justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center flex-1 max-w-xl"><div class="relative w-full"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span><input class="w-full bg-surface-container-low rounded-lg pl-10 pr-4 py-2 font-body-sm text-body-sm text-on-surface placeholder:text-text-muted outline-none focus:bg-surface-container-lowest transition-all" placeholder="Search leads, accounts, invoices, ARR..." type="text"></div></div><div class="flex items-center gap-space-md"><button class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><button class="p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">help</span></button><div class="h-6 w-px bg-surface-border"></div><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden md:flex flex-col text-left leading-none"><span class="font-label-md text-label-md text-text-primary">Alex Morgan</span><span class="font-label-sm text-label-sm text-text-muted mt-0.5">Manager</span></div></div></div></header><main class="relative pt-16 bg-canvas-slate min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Context Header Bar -->
+<div class="px-margin pt-space-lg pb-space-md flex flex-col gap-space-sm bg-surface-container-lowest shadow-sm">
+<!-- Breadcrumb & RBAC System Tag -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-text-muted">
+<span>Operations</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span>Directory</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-text-primary font-semibold">Organisations &amp; Contacts</span>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container-low px-2 py-0.5 rounded-full text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">verified_user</span>
+<span>Shared Enterprise Directory • System Enforced RBAC</span>
+</div>
+</div>
+<!-- Title & Action Command Bar -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md mt-1">
+<div class="flex flex-col">
+<h1 class="font-headline-lg text-headline-lg text-text-primary tracking-tight">Organisation &amp; Contact Directory</h1>
+<p class="font-body-md text-body-md text-text-muted mt-0.5">
+          Centralized relationship master data linking company entities, multi-organisation contact designations, and consent governance.
+        </p>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm">
+<!-- Import Button -->
+<button class="group flex items-center gap-1.5 px-3 py-1.5 bg-surface-container-low hover:bg-surface-container-high rounded text-text-primary font-label-md text-label-md transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">upload_file</span>
+<span>Import CSV</span>
+<span class="px-1.5 py-0.2 text-[10px] bg-surface-container rounded text-text-muted">2k Max</span>
+</button>
+<!-- Export Directory -->
+<button class="flex items-center gap-1.5 px-3 py-1.5 bg-surface-container-low hover:bg-surface-container-high rounded text-text-primary font-label-md text-label-md transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px] text-text-muted">download</span>
+<span>Export</span>
+<span class="px-1.5 py-0.2 text-[10px] bg-surface-container rounded text-text-muted">50k Cap</span>
+</button>
+<!-- Merge Duplicates Warning Pill -->
+<button class="flex items-center gap-1.5 px-3 py-1.5 bg-deal-closing/20 hover:bg-deal-closing/30 text-on-surface rounded font-label-md text-label-md transition-all" type="button">
+<span class="material-symbols-outlined text-[18px] text-tertiary">call_merge</span>
+<span>Merge Duplicates</span>
+<span class="px-1.5 py-0.2 text-[10px] bg-tertiary-container text-on-tertiary rounded font-bold">1</span>
+<span class="text-[10px] uppercase font-bold text-tertiary tracking-wider pl-0.5">Mgr+</span>
+</button>
+<!-- Primary Create Action -->
+<button class="flex items-center gap-1.5 px-4 py-1.5 bg-primary-container hover:bg-primary text-on-primary rounded font-label-md text-label-md shadow-sm transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>+ New Organisation / Contact</span>
+</button>
+</div>
+</div>
+</div>
+<!-- View Switcher Tabs & Master Search Filters Bar -->
+<div class="px-margin py-space-sm bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<!-- Tabs -->
+<div class="flex items-center gap-space-xs">
+<button class="flex items-center gap-2 px-3 py-2 bg-primary-container text-on-primary rounded font-label-md text-label-md shadow-sm" type="button">
+<span>All Organisations</span>
+<span class="px-1.5 py-0.2 bg-on-primary/20 text-on-primary rounded-full text-label-sm font-bold">48</span>
+</button>
+<button class="flex items-center gap-2 px-3 py-2 text-on-surface-variant hover:bg-surface-container-low rounded font-label-md text-label-md transition-colors" type="button">
+<span>All Contacts</span>
+<span class="px-1.5 py-0.2 bg-surface-container text-text-muted rounded-full text-label-sm">182</span>
+</button>
+<button class="flex items-center gap-2 px-3 py-2 text-on-surface-variant hover:bg-surface-container-low rounded font-label-md text-label-md transition-colors" type="button">
+<span>Duplicate Triage</span>
+<span class="px-1.5 py-0.2 bg-tertiary-fixed text-on-tertiary-fixed rounded-full text-label-sm font-bold">1</span>
+</button>
+<button class="flex items-center gap-2 px-3 py-2 text-on-surface-variant hover:bg-surface-container-low rounded font-label-md text-label-md transition-colors" type="button">
+<span>Do Not Contact / Privacy</span>
+<span class="px-1.5 py-0.2 bg-surface-container text-text-muted rounded-full text-label-sm">3</span>
+</button>
+</div>
+<!-- Quick Metrics Ribbon -->
+<div class="hidden xl:flex items-center gap-space-md text-body-sm font-body-sm text-text-muted">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span>KYC/Tax Confirmed: <strong class="text-text-primary">94.2%</strong></span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-deal-closing"></span>
+<span>Consent Active (GDPR/CCPA): <strong class="text-text-primary">100%</strong></span>
+</div>
+</div>
+</div>
+<!-- Filter Control Toolbar -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-sm pt-space-xs">
+<!-- Search Input -->
+<div class="md:col-span-4 relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span>
+<input class="w-full bg-surface-container-low rounded pl-9 pr-3 py-1.5 font-body-sm text-body-sm text-text-primary placeholder:text-text-muted outline-none focus:bg-surface-container-lowest transition-all" placeholder="Filter by company name, normalized domain, contact, city or tax ID..." type="text">
+</div>
+<!-- Organisation Type Filter -->
+<div class="md:col-span-2">
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container-low hover:bg-surface-container rounded pl-3 pr-8 py-1.5 font-body-sm text-body-sm text-text-primary outline-none cursor-pointer">
+<option value="">Org Type: All Categories</option>
+<option selected="" value="bank">Financial Institution / Bank</option>
+<option value="tech">Healthcare SaaS &amp; Cloud</option>
+<option value="enterprise">Global Enterprise</option>
+<option value="regulator">Regulatory &amp; Compliance</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-outline text-[16px] pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Country / Region Filter -->
+<div class="md:col-span-2">
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container-low hover:bg-surface-container rounded pl-3 pr-8 py-1.5 font-body-sm text-body-sm text-text-primary outline-none cursor-pointer">
+<option value="">Region: Global (All)</option>
+<option value="us">US - North America</option>
+<option value="uk">UK &amp; Crown Terr.</option>
+<option value="eu">EU / EEA Jurisdictions</option>
+<option value="apac">APAC Tier 1</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-outline text-[16px] pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Account Status Filter -->
+<div class="md:col-span-2">
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container-low hover:bg-surface-container rounded pl-3 pr-8 py-1.5 font-body-sm text-body-sm text-text-primary outline-none cursor-pointer">
+<option value="">Status: Active &amp; Pipeline</option>
+<option value="prospect">Prospect</option>
+<option value="customer">Active Customer</option>
+<option value="dormant">Former / Dormant</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-outline text-[16px] pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Consent Basis Filter -->
+<div class="md:col-span-2">
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container-low hover:bg-surface-container rounded pl-3 pr-8 py-1.5 font-body-sm text-body-sm text-text-primary outline-none cursor-pointer">
+<option value="">Consent: All Bases</option>
+<option value="consent">Explicit GDPR Consent</option>
+<option value="legitimate">Legitimate Interest</option>
+<option value="inbound">Direct Inbound RFP</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-outline text-[16px] pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Master-Detail Work Surface -->
+<div class="px-margin py-space-md grid grid-cols-12 gap-gutter items-start">
+<!-- LEFT TABLE: Master Directory List (8 of 12 cols on desktop) -->
+<div class="col-span-12 xl:col-span-8 flex flex-col bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<!-- Table Header Status Strip -->
+<div class="px-space-md py-space-sm bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-xs font-label-md text-label-md text-text-primary font-bold">
+<span class="material-symbols-outlined text-[18px] text-primary">domain</span>
+<span>Corporate Entities &amp; Designated Representatives</span>
+<span class="font-body-sm text-body-sm text-text-muted font-normal">(Displaying 48 verified accounts)</span>
+</div>
+<div class="flex items-center gap-space-xs text-text-muted">
+<button class="p-1 hover:bg-surface-container rounded text-outline hover:text-text-primary" title="Density Switcher" type="button">
+<span class="material-symbols-outlined text-[18px]">density_medium</span>
+</button>
+<button class="p-1 hover:bg-surface-container rounded text-outline hover:text-text-primary" title="Column Visibility" type="button">
+<span class="material-symbols-outlined text-[18px]">view_column</span>
+</button>
+</div>
+</div>
+<!-- High-Density Responsive Table Container -->
+<div class="overflow-x-auto">
+<table class="w-full text-left font-body-sm text-body-sm border-collapse">
+<thead>
+<tr class="bg-surface-container-low/70 text-text-muted font-label-sm text-label-sm tracking-wider uppercase">
+<th class="py-2.5 px-3">Organisation &amp; Domain</th>
+<th class="py-2.5 px-3">Owner / Pod</th>
+<th class="py-2.5 px-3">Industry Tier</th>
+<th class="py-2.5 px-3">Designated Contact</th>
+<th class="py-2.5 px-3">People RBAC</th>
+<th class="py-2.5 px-3">Pipeline Intel</th>
+<th class="py-2.5 px-3">Compliance</th>
+<th class="py-2.5 px-3 text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-low">
+<!-- ROW 1: Apex Financial Group (SELECTED / ACTIVE DOSSIER) -->
+<tr class="bg-primary/5 hover:bg-primary/10 transition-colors cursor-pointer group">
+<td class="py-3 px-3">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded bg-primary-container text-on-primary flex items-center justify-center font-bold text-label-md shadow-sm">
+                    AF
+                  </div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-title-md text-title-md text-text-primary font-bold group-hover:text-primary transition-colors leading-tight">Apex Financial Group</span>
+<span class="px-1 py-0.2 bg-surface-container text-[10px] text-text-muted rounded font-bold">US</span>
+</div>
+<a class="font-body-sm text-body-sm text-secondary hover:underline flex items-center gap-0.5 leading-none mt-0.5" href="#">
+                      apexfinancial.com
+                      <span class="material-symbols-outlined text-[11px]">arrow_outward</span>
+</a>
+</div>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-text-primary font-medium">Alex Morgan</span>
+<span class="font-label-sm text-label-sm text-text-muted">Tier 1 Capital Pod</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-text-primary">Capital Markets</span>
+<span class="font-label-sm text-label-sm text-text-muted">Tier-1 Banking</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-text-primary font-medium">Elena Rostova</span>
+<span class="font-label-sm text-label-sm text-secondary">VP Treasury &amp; Cash Ops</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 bg-surface-container rounded text-text-primary font-bold text-[11px]">6 contacts</span>
+<span class="text-[10px] text-text-muted" title="FR-ORG-004 Enforcement">(4 visible)</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col gap-0.5 font-label-sm text-label-sm">
+<span class="inline-flex items-center gap-1 text-deal-closing font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-deal-closing"></span> 1 Lead [HOT 75]
+                  </span>
+<span class="text-primary font-medium">1 Won Opp [$84k]</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm font-semibold">Tax &amp; PO Valid</span>
+</div>
+</td>
+<td class="py-3 px-3 text-right">
+<button class="p-1 hover:bg-surface-container rounded text-text-muted hover:text-text-primary" title="Record Options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- ROW 2: Starlight Data Labs -->
+<tr class="hover:bg-surface-container-low transition-colors cursor-pointer group">
+<td class="py-3 px-3">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded bg-secondary-container text-on-secondary-container flex items-center justify-center font-bold text-label-md shadow-sm">
+                    ST
+                  </div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-title-md text-title-md text-text-primary font-bold group-hover:text-primary transition-colors leading-tight">Starlight Data Labs</span>
+<span class="px-1 py-0.2 bg-surface-container text-[10px] text-text-muted rounded font-bold">UK</span>
+</div>
+<a class="font-body-sm text-body-sm text-secondary hover:underline flex items-center gap-0.5 leading-none mt-0.5" href="#">
+                      starlightlabs.co.uk
+                      <span class="material-symbols-outlined text-[11px]">arrow_outward</span>
+</a>
+</div>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-text-primary font-medium">Sarah Jenkins</span>
+<span class="font-label-sm text-label-sm text-text-muted">EMEA Commercial</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-text-primary">Fintech Analytics</span>
+<span class="font-label-sm text-label-sm text-text-muted">High Growth Scaleup</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-text-primary font-medium">Marcus Vance</span>
+<span class="font-label-sm text-label-sm text-text-muted">VP Platform Eng</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 bg-surface-container rounded text-text-primary font-bold text-[11px]">3 contacts</span>
+<span class="text-[10px] text-text-muted">(3 visible)</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col gap-0.5 font-label-sm text-label-sm">
+<span class="text-text-primary font-medium">2 Active Quotes</span>
+<span class="text-text-muted">Pipeline: $115k</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm font-semibold">GB-VAT OK</span>
+</div>
+</td>
+<td class="py-3 px-3 text-right">
+<button class="p-1 hover:bg-surface-container rounded text-text-muted hover:text-text-primary" title="Record Options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- ROW 3: Beacon Health Network -->
+<tr class="hover:bg-surface-container-low transition-colors cursor-pointer group">
+<td class="py-3 px-3">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded bg-surface-variant text-on-surface-variant flex items-center justify-center font-bold text-label-md shadow-sm">
+                    BH
+                  </div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-title-md text-title-md text-text-primary font-bold group-hover:text-primary transition-colors leading-tight">Beacon Health Network</span>
+<span class="px-1 py-0.2 bg-surface-container text-[10px] text-text-muted rounded font-bold">US</span>
+</div>
+<a class="font-body-sm text-body-sm text-secondary hover:underline flex items-center gap-0.5 leading-none mt-0.5" href="#">
+                      beaconhealth.org
+                      <span class="material-symbols-outlined text-[11px]">arrow_outward</span>
+</a>
+</div>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-text-primary font-medium">David Ruiz</span>
+<span class="font-label-sm text-label-sm text-text-muted">Healthcare Strategic</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-text-primary">Healthcare SaaS</span>
+<span class="font-label-sm text-label-sm text-text-muted">HIPAA Regulated</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-text-primary font-medium">Claire Bennett</span>
+<span class="font-label-sm text-label-sm text-text-muted">Chief Medical Info Off.</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 bg-surface-container rounded text-text-primary font-bold text-[11px]">8 contacts</span>
+<span class="text-[10px] text-text-muted">(5 visible)</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col gap-0.5 font-label-sm text-label-sm">
+<span class="text-text-primary font-medium">1 Issued INV</span>
+<span class="text-text-muted">$42,500 Paid</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm font-semibold">BAA Signed</span>
+</div>
+</td>
+<td class="py-3 px-3 text-right">
+<button class="p-1 hover:bg-surface-container rounded text-text-muted hover:text-text-primary" title="Record Options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- ROW 4: Vortex Systems -->
+<tr class="hover:bg-surface-container-low transition-colors cursor-pointer group">
+<td class="py-3 px-3">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-bold text-label-md shadow-sm">
+                    VG
+                  </div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-title-md text-title-md text-text-primary font-bold group-hover:text-primary transition-colors leading-tight">Vortex Global Tech</span>
+<span class="px-1 py-0.2 bg-surface-container text-[10px] text-text-muted rounded font-bold">DE</span>
+</div>
+<a class="font-body-sm text-body-sm text-secondary hover:underline flex items-center gap-0.5 leading-none mt-0.5" href="#">
+                      vortex-systems.de
+                      <span class="material-symbols-outlined text-[11px]">arrow_outward</span>
+</a>
+</div>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-text-primary font-medium">Alex Morgan</span>
+<span class="font-label-sm text-label-sm text-text-muted">Enterprise Direct</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-text-primary">Industrial Automation</span>
+<span class="font-label-sm text-label-sm text-text-muted">DAX MidCap</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-text-primary font-medium">Klaus Richter</span>
+<span class="font-label-sm text-label-sm text-text-muted">Head of Infrastructure</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 bg-surface-container rounded text-text-primary font-bold text-[11px]">4 contacts</span>
+<span class="text-[10px] text-text-muted">(4 visible)</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col gap-0.5 font-label-sm text-label-sm">
+<span class="text-deal-closing font-medium">Quote In Review</span>
+<span class="text-text-muted">$62k Proposed</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-1 text-outline">
+<span class="material-symbols-outlined text-[16px]">pending</span>
+<span class="font-label-sm text-label-sm">Tax ID Verification</span>
+</div>
+</td>
+<td class="py-3 px-3 text-right">
+<button class="p-1 hover:bg-surface-container rounded text-text-muted hover:text-text-primary" title="Record Options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- ROW 5: OmniGlobal Retail -->
+<tr class="hover:bg-surface-container-low transition-colors cursor-pointer group">
+<td class="py-3 px-3">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded bg-surface-container-high text-on-surface flex items-center justify-center font-bold text-label-md shadow-sm">
+                    OG
+                  </div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-title-md text-title-md text-text-primary font-bold group-hover:text-primary transition-colors leading-tight">OmniGlobal Retail</span>
+<span class="px-1 py-0.2 bg-surface-container text-[10px] text-text-muted rounded font-bold">FR</span>
+</div>
+<a class="font-body-sm text-body-sm text-secondary hover:underline flex items-center gap-0.5 leading-none mt-0.5" href="#">
+                      omniglobal.fr
+                      <span class="material-symbols-outlined text-[11px]">arrow_outward</span>
+</a>
+</div>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-text-primary font-medium">Sarah Jenkins</span>
+<span class="font-label-sm text-label-sm text-text-muted">EMEA Retail Pod</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-text-primary">E-Commerce Omnichannel</span>
+<span class="font-label-sm text-label-sm text-text-muted">Enterprise Tier</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-text-primary font-medium">Amelie Dubois</span>
+<span class="font-label-sm text-label-sm text-text-muted">VP Supply Chain Tech</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 bg-surface-container rounded text-text-primary font-bold text-[11px]">11 contacts</span>
+<span class="text-[10px] text-text-muted">(7 visible)</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col gap-0.5 font-label-sm text-label-sm">
+<span class="text-primary font-medium">1 Won Opp [$140k]</span>
+<span class="text-text-muted">Renewal: Nov 2026</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm font-semibold">FR-TVA Valid</span>
+</div>
+</td>
+<td class="py-3 px-3 text-right">
+<button class="p-1 hover:bg-surface-container rounded text-text-muted hover:text-text-primary" title="Record Options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination and Bulk Record Footer -->
+<div class="px-space-md py-space-sm bg-surface-container-low flex flex-col sm:flex-row items-center justify-between gap-space-sm font-body-sm text-body-sm text-text-muted">
+<div class="flex items-center gap-2">
+<span>Showing <strong>1 - 5</strong> of <strong>48</strong> Organisations</span>
+<span class="text-outline">•</span>
+<span class="text-secondary font-medium">Role-based Access Filtering enforced for Manager View</span>
+</div>
+<div class="flex items-center gap-1">
+<button class="p-1 hover:bg-surface-container rounded text-outline disabled:opacity-40" disabled="" type="button">
+<span class="material-symbols-outlined text-[18px]">first_page</span>
+</button>
+<button class="p-1 hover:bg-surface-container rounded text-outline disabled:opacity-40" disabled="" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="px-2.5 py-0.5 bg-primary-container text-on-primary rounded font-bold text-label-sm" type="button">1</button>
+<button class="px-2.5 py-0.5 hover:bg-surface-container text-text-primary rounded font-label-sm" type="button">2</button>
+<button class="px-2.5 py-0.5 hover:bg-surface-container text-text-primary rounded font-label-sm" type="button">3</button>
+<button class="p-1 hover:bg-surface-container rounded text-text-muted hover:text-text-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+<button class="p-1 hover:bg-surface-container rounded text-text-muted hover:text-text-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">last_page</span>
+</button>
+</div>
+</div>
+</div>
+<!-- RIGHT PANEL: Selected Entity Quick Dossier Drawer (Apex Financial Group) (4 of 12 cols) -->
+<div class="col-span-12 xl:col-span-4 flex flex-col gap-space-md">
+<!-- Duplicate Warning Alert Box (SRS 4.2 Merge Duplicate Feature) -->
+<div class="bg-tertiary-fixed/30 rounded-xl p-space-md flex flex-col gap-space-xs shadow-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-2 text-tertiary font-title-md text-title-md font-bold">
+<span class="material-symbols-outlined text-[20px]">warning</span>
+<span>Duplicate Candidate Detected</span>
+</div>
+<span class="px-1.5 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-bold rounded">98% Match</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+          Normalized name match: <strong>Apex Global Clearing LLC</strong> (Created 2d ago by SDR Team) appears to be an unlinked subsidiary.
+        </p>
+<div class="flex items-center gap-space-sm mt-1">
+<button class="px-3 py-1 bg-deal-closing text-text-primary font-label-md text-label-md font-bold rounded hover:bg-deal-closing/90 transition-all flex items-center gap-1 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">call_merge</span>
+<span>Initiate Entity Merge</span>
+</button>
+<button class="px-2.5 py-1 text-text-muted hover:text-text-primary font-label-md text-label-md" type="button">
+            Dismiss
+          </button>
+</div>
+</div>
+<!-- Selected Entity Dossier Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<!-- Drawer Header with Company Identity -->
+<div class="p-space-md bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-lg bg-primary-container text-on-primary flex items-center justify-center font-bold text-headline-md shadow-md">
+                AF
+              </div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-md text-headline-md text-text-primary font-bold">Apex Financial</span>
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;" title="Enterprise Verified Legal Entity">verified</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-muted">Legal: Apex Financial Services Group N.A.</span>
+</div>
+</div>
+<button class="p-1 hover:bg-surface-container rounded text-outline hover:text-text-primary" title="Open Full Screen Dossier" type="button">
+<span class="material-symbols-outlined text-[20px]">open_in_new</span>
+</button>
+</div>
+<!-- Metadata Badges -->
+<div class="flex flex-wrap items-center gap-1.5 pt-1">
+<span class="px-2 py-0.5 bg-primary/10 text-primary font-label-sm text-label-sm font-semibold rounded">
+              Tier 1 Target
+            </span>
+<span class="px-2 py-0.5 bg-surface-container text-text-muted font-label-sm text-label-sm rounded flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">location_on</span> New York, US / London, UK
+            </span>
+<span class="px-2 py-0.5 bg-surface-container text-text-muted font-label-sm text-label-sm rounded">
+              EIN: US-9482103
+            </span>
+</div>
+</div>
+<!-- Headquarters & Compliance Overview Section -->
+<div class="p-space-md flex flex-col gap-space-sm bg-surface-container-lowest">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-muted font-bold">Entity Structure &amp; Compliance (FR-ORG-005)</span>
+<div class="grid grid-cols-2 gap-space-sm font-body-sm text-body-sm bg-surface-container-low p-space-sm rounded-lg">
+<div class="flex flex-col">
+<span class="text-text-muted text-[11px]">Primary Billing Address</span>
+<span class="text-text-primary font-medium mt-0.5">One World Trade Ctr, Suite 48</span>
+<span class="text-text-muted">New York, NY 10007, USA</span>
+</div>
+<div class="flex flex-col">
+<span class="text-text-muted text-[11px]">Tax Status / Reg PO</span>
+<span class="text-primary font-semibold mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">task_alt</span> Verified Exempt
+              </span>
+<span class="text-text-muted">Net 30 Master Services Agmt</span>
+</div>
+</div>
+</div>
+<!-- Associated Contacts & Multi-Org Roles (FR-CON-004) -->
+<div class="p-space-md flex flex-col gap-space-sm bg-surface-container-lowest">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-muted font-bold">Associated Stakeholders (FR-CON-004)</span>
+<span class="px-1.5 py-0.2 bg-primary/10 text-primary font-bold rounded text-[11px]">2 Key Contacts</span>
+</div>
+<button class="text-secondary hover:text-primary font-label-sm text-label-sm font-semibold flex items-center gap-0.5" type="button">
+<span class="material-symbols-outlined text-[14px]">person_add</span>
+<span>Add Person</span>
+</button>
+</div>
+<!-- Person 1: Elena Rostova (Main VP Treasury) -->
+<div class="p-space-sm bg-surface-container-low hover:bg-surface-container transition-all rounded-lg flex flex-col gap-1.5">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-label-sm">
+                  ER
+                </div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1">
+<span class="font-title-md text-title-md text-text-primary font-bold">Elena Rostova</span>
+<span class="px-1 py-0.2 bg-primary-container text-on-primary text-[10px] font-bold rounded">Primary</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">VP Treasury &amp; Cash Ops</span>
+</div>
+</div>
+<span class="px-1.5 py-0.5 bg-deal-closing/20 text-on-surface text-[10px] font-bold rounded">Decision Maker</span>
+</div>
+<!-- Contact Specs & Consent Badge -->
+<div class="flex flex-wrap items-center justify-between gap-1 text-[12px] pt-1 text-text-muted">
+<div class="flex items-center gap-1 text-text-primary">
+<span class="material-symbols-outlined text-[14px] text-primary">mail</span>
+<span>e.rostova@apexfinancial.com</span>
+</div>
+<div class="flex items-center gap-1 text-text-primary">
+<span class="material-symbols-outlined text-[14px] text-primary">call</span>
+<span>+1 (212) 555-0194</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1 font-label-sm text-label-sm">
+<span class="text-primary flex items-center gap-1 font-semibold">
+<span class="material-symbols-outlined text-[14px]">security</span> GDPR Opt-In (Signed 14-Jan-2026)
+              </span>
+<span class="text-text-muted">Role in: 2 other entities</span>
+</div>
+</div>
+<!-- Person 2: David Lin (Director Clearing) -->
+<div class="p-space-sm bg-surface-container-low hover:bg-surface-container transition-all rounded-lg flex flex-col gap-1.5">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center font-bold text-label-sm">
+                  DL
+                </div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-text-primary font-bold">David Lin</span>
+<span class="font-body-sm text-body-sm text-text-muted">Director of Clearing &amp; Settlements</span>
+</div>
+</div>
+<span class="px-1.5 py-0.5 bg-surface-container text-text-muted text-[10px] font-bold rounded">Technical Evaluator</span>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-1 text-[12px] pt-1 text-text-muted">
+<div class="flex items-center gap-1 text-text-primary">
+<span class="material-symbols-outlined text-[14px] text-text-muted">mail</span>
+<span>d.lin@apexfinancial.com</span>
+</div>
+<span class="text-primary flex items-center gap-1 font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">check</span> Inbound Lead Consent
+              </span>
+</div>
+</div>
+</div>
+<!-- Quick Activity & Sales Pipelines Links -->
+<div class="p-space-md flex flex-col gap-space-sm bg-surface-container-low">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-muted font-bold">Connected Commercial Records</span>
+<div class="flex flex-col gap-space-xs">
+<!-- Opportunity Link -->
+<a class="p-2.5 bg-surface-container-lowest hover:bg-surface-bright rounded flex items-center justify-between transition-colors shadow-sm" href="#">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">trending_up</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-text-primary font-bold">OPP-2026-0042</span>
+<span class="font-body-sm text-body-sm text-text-muted">Treasury Modernization Sprint</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-title-md text-title-md text-text-primary font-bold">$84,000</span>
+<span class="block font-label-sm text-label-sm text-deal-closing font-semibold">Closing Q3 (85%)</span>
+</div>
+</a>
+<!-- Active Lead Link -->
+<a class="p-2.5 bg-surface-container-lowest hover:bg-surface-bright rounded flex items-center justify-between transition-colors shadow-sm" href="#">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-deal-closing text-[18px]">local_fire_department</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-text-primary font-bold">Hot Inbound RFP Lead</span>
+<span class="font-body-sm text-body-sm text-text-muted">Score: 75 • Assigned to Alex M.</span>
+</div>
+</div>
+<span class="px-2 py-0.5 bg-deal-closing/20 text-on-surface font-label-sm text-label-sm font-bold rounded">
+                Stage 3
+              </span>
+</a>
+<!-- Quote Link -->
+<a class="p-2.5 bg-surface-container-lowest hover:bg-surface-bright rounded flex items-center justify-between transition-colors shadow-sm" href="#">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">receipt_long</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-text-primary font-bold">Quote Q-2026-0018</span>
+<span class="font-body-sm text-body-sm text-text-muted">Master Platform Subscription</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Issued (Pending Sign)</span>
+</a>
+</div>
+</div>
+<!-- Drawer Action Footer -->
+<div class="p-space-md bg-surface-container-lowest flex items-center justify-between gap-space-sm">
+<button class="flex-1 py-2 px-3 bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md font-semibold rounded text-center transition-all shadow-sm" type="button">
+            View Complete Dossier
+          </button>
+<button class="p-2 hover:bg-surface-container rounded text-outline hover:text-text-primary" title="Log Communication Activity" type="button">
+<span class="material-symbols-outlined text-[20px]">add_comment</span>
+</button>
+<button class="p-2 hover:bg-surface-container rounded text-outline hover:text-text-primary" title="Send Legal NDA / Consent Doc" type="button">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Micro-interaction / Interactive tabs trigger script -->
+<script>
+    // Tab switching micro-interactions and high-velocity filter updates
+    document.addEventListener('DOMContentLoaded', () => {
+      const tableRows = document.querySelectorAll('tbody tr');
+      tableRows.forEach(row => {
+        row.addEventListener('click', (e) => {
+          if (e.target.closest('button') || e.target.closest('a')) return;
+          tableRows.forEach(r => r.classList.remove('bg-primary/5', 'hover:bg-primary/10'));
+          row.classList.add('bg-primary/5');
+        });
+      });
+    });
+  </script>
+</div></main></div>
+
+</body></html>
